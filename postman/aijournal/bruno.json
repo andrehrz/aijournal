@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "aijournal",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
